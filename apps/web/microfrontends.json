@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/microfrontends.json",
+  "applications": {
+    "web": {
+      "development": {
+        "task": "dev",
+        "fallback": "https://localhost:3000"
+      }
+    },
+    "tanstack-app": {
+      "routing": [
+        { "paths": ["/app/:path*"] }
+      ],
+      "development": {
+        "task": "dev"
+      }
+    }
+  }
+}
